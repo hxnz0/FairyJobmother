@@ -1,0 +1,16 @@
+{
+    "name": "FairyJobmother.Core",
+    "rootNamespace": "FairyJobmother.Core",
+    "references": [
+        "GUID:76637067ac8138044b656834aacf110f"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
