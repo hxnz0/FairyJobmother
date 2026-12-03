@@ -1,0 +1,37 @@
+# Unity: генерируется редактором, в репозиторий не нужно
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Сборки
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Файлы, которые Unity генерирует для IDE
+.vs/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+.vsconfig
+
+# Крэш-логи и профайлер
+sysinfo.txt
+crashlytics-build.properties
+
+# Операционные системы
+.DS_Store
+Thumbs.db
+Desktop.ini
